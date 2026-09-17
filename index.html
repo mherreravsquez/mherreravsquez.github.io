@@ -1,499 +1,65 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Game designer and gameplay programmer based in Santiago, Chile. Founder of Plants Path Collective.">
-  <meta property="og:title" content="Marcelo Herrera Vásquez — Game Developer">
-  <meta property="og:description" content="Game designer and gameplay programmer. Unity, procedural generation, experimental games">
-  <title>Marcelo Herrera Vásquez — Game Developer</title>
-  <script>
-    window.BLOG_BASE = 'https://mherreravsquez.github.io/blog-posts';
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,300;0,400;0,500;0,700;0,900;1,700&family=Rajdhani:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
-  
-  <link rel="stylesheet" href="css/core.css">
-  <link rel="stylesheet" href="css/components.css">
-  <link rel="stylesheet" href="css/sections.css">  
-  
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>mherreravsquez</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/core.css">
 </head>
 <body>
 
-<!-- Custom cursor -->
-<div id="cursor"></div>
-<div id="cursor-ring"></div>
+<div class="lang-toggle glass-panel"><button class="active">Esp</button><button>Eng</button></div>
 
-<div class="page">
-
-  <!-- ═══════════════════ NAV ═══════════════════ -->
-  <nav id="nav">
-    <a href="index.html" class="nav-logo">MHERRERA<span class="acc">VSQUEZ</span></a>
-    <div class="nav-center">
-      <a href="#projects" class="nav-link" data-section="projects" data-i18n="nav.projects">Projects</a>
-      <a href="#studio"   class="nav-link" data-section="studio"   data-i18n="nav.studio">Studio</a>
-      <a href="#devlog"   class="nav-link" data-section="devlog"   data-i18n="nav.devlog">Devlog</a>
-      <a href="#about"    class="nav-link" data-section="about"    data-i18n="nav.about">About</a>
-      <a href="#contact"  class="nav-link" data-section="contact"  data-i18n="nav.contact">Contact</a>
-    </div>
-    <div class="nav-right">
-      <div class="lang-toggle">
-        <button class="lang-btn active" data-lang="en">EN</button>
-        <button class="lang-btn" data-lang="es">ES</button>
-      </div>
-      <a href="assets/resume-marceloherrera-en.pdf" target="_blank" class="nav-cv" data-i18n="nav.cv">CV</a>
-    </div>
-  </nav>
-
-  <!-- ═══════════════════ HERO ═══════════════════ -->
-  <section id="hero">
-    <div class="hero-glow-l"></div>
-    <div class="hero-glow-r"></div>
-
-    <!-- Ticker -->
-    <div class="hero-ticker">
-      <div class="ticker-inner">
-        <span class="dot"> ▸ </span>
-        <span class="hi">GAME DESIGNER</span>
-        <span class="dot"> ▸ </span>
-        <span>PLANTS PATH COLLECTIVE</span>
-        <span class="dot"> ▸ </span>
-        <span class="hi">SANTIAGO, CHILE</span>
-        <span class="dot"> ▸ </span>
-        <span>GAMEPLAY PROGRAMMER</span>
-        <span class="dot"> ▸ </span>
-        <span class="hi">GAME DEVELOPER</span>
-        <span class="dot"> ▸ </span>
-        <span>Experimental Games</span>
-      </div>
-    </div>
-
-    <!-- Hero background carousel -->
-    <div class="hero-bg-carousel" id="hero-bg-carousel">
-      <div class="hbg-track" id="hbg-track"></div>
-      <div class="hbg-overlay"></div>
-    </div>
-
-    <div class="hero-body">
-
-      <div class="hero-left">
-        <div class="hero-eyebrow">
-          <span data-i18n="hero.eyebrow">Game Developer — Gameplay Programmer</span>
-        </div>
-        <div class="hero-name">
-          <span class="r1">MARCELO</span>
-          <span class="r2">HERRERA</span>
-          <span class="r3">VÁSQUEZ</span>
-        </div>
-        <div class="hero-meta">
-          <p class="hero-desc" data-i18n="hero.desc">I design and build games — from systemic mechanics and procedural worlds to atmospheric narratives. Based in Santiago, Chile, and running <span style="color:var(--pink);">Plants Path Collective</span> as a solo dev.</p>
-        </div>
-        <div class="hero-ctas">
-          <a href="#projects" class="btn-primary" data-i18n="hero.cta.projects">View Projects</a>
-          <a href="#devlog"   class="btn-ghost"   data-i18n="hero.cta.devlog">Read Devlog</a>
-        </div>
-        <div class="hero-stats">
-          <div class="hstat">
-            <div class="hstat-n">5+</div>
-            <div class="hstat-l" data-i18n="hero.stat.projects">Projects</div>
-          </div>
-          <div class="hstat">
-            <div class="hstat-n">4</div>
-            <div class="hstat-l" data-i18n="hero.stat.released">Released</div>
-          </div>
-          <div class="hstat">
-            <div class="hstat-n">1</div>
-            <div class="hstat-l" data-i18n="hero.stat.jams">Game Jams</div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Hero background carousel -->
-
+<div class="viewport" id="viewport">
+  <section class="section" id="home">
+    <div class="home-inner glass-panel">
+      <div class="kicker">Santiago, Chile — Game Developer</div>
+      <h1>Marcelo Herrera Vásquez</h1>
+      <p>Diseño y programo juegos con foco en sistemas que sorprenden. Plants Path Collective es mi estudio — un solo desarrollador, varios mundos en construcción.</p>
     </div>
   </section>
 
-  <!-- ═══════════════════ PROJECTS ═══════════════════ -->
-  <section id="projects">
-    <div class="wrap">
-      <div class="sec-head fade-in">
-        <span class="sec-tag">02 — Work</span>
-        <h2 class="sec-title"><span data-i18n="projects.title">Projects</span></h2>
-        <div class="sec-rule"></div>
+  <section class="section" id="about">
+    <div class="about-grid glass-panel">
+      <div class="about-photo">
+        <img src="assets/pfp.webp" alt="Foto de Marcelo Herrera Vásquez"> 
       </div>
-
-      <div class="proj-filters fade-in">
-        <button class="filter-btn active" data-filter="all"       data-i18n="projects.filter.all">All</button>
-        <button class="filter-btn"        data-filter="studio"    data-i18n="projects.filter.studio">Studio</button>
-        <button class="filter-btn"        data-filter="jam"       data-i18n="projects.filter.jam">Jam</button>
-        <button class="filter-btn"        data-filter="personal"    data-i18n="projects.filter.personal">Personal</button>
-      </div>
-
-      <div class="proj-grid" id="projects-grid">
-        <!-- Populated by main.js → renderProjectGrid() -->
-        <div style="grid-column:span 12;padding:40px;font-family:var(--mono);font-size:11px;color:var(--text-secondary);display:flex;align-items:center;gap:12px;">
-          <span class="loading-spinner"></span> Loading projects...
-        </div>
+      <div class="about-copy">
+        <p>Soy <b>Marcelo Herrera Vásquez</b>, también conocido como Marchel, diseñador y desarrollador de juegos radicado en Santiago, Chile.</p>
+        <p>Mi herramienta principal es Unity 6, aunque tengo experiencia con otros motores como Unreal Engine. Me importa la distancia entre la intención de diseño y la experiencia del jugador.</p>
+        <p>Dirijo <b>Plants Path Collective</b>, un estudio pequeño enfocado en juegos experimentales y atmosféricos.</p>
       </div>
     </div>
   </section>
 
-  <!-- ═══════════════════ STUDIO ═══════════════════ -->
-  <section id="studio">
-    <div class="studio-bg"></div>
-    <div class="wrap">
-      <div class="sec-head fade-in">
-        <span class="sec-tag" data-i18n="studio.tag">01 — Studio</span>
-        <h2 class="sec-title"><span class="sec-title-acc">Plants</span> Path<br><span class="sec-title-out">Collective</span></h2>
-        <div class="sec-rule"></div>
-      </div>
-
-      <div class="studio-grid fade-in">
-        
-        <!-- Identity -->
-        <div class="studio-left">
-          <div class="studio-logo-lockup">
-            <div class="studio-logo">
-              <span class="green">Plants</span><br>
-              Path<br>
-              <span class="faded">Collective</span>
-            </div>
-            <div class="studio-sub" data-i18n="studio.sub">Independent Game Studio</div>
-          </div>
-          <p class="studio-desc" data-i18n="studio.desc">
-            Plants Path Collective is an independent game studio focused on handcrafted experiences that blend systemic
-            design with atmospheric storytelling. We build games that feel like places worth returning to.
-          </p>
-          <div class="studio-pills">
-            <span class="studio-pill hi" data-i18n="studio.pill.active">Active</span>
-            <span class="studio-pill hi" data-i18n="studio.pill.unity">Unity Engine</span>
-            <span class="studio-pill"    data-i18n="studio.pill.indie">Indie</span>
-            <span class="studio-pill"    data-i18n="studio.pill.chile">Chile</span>
-            <span class="studio-pill"    data-i18n="studio.pill.solo">Solo Dev</span>
-          </div>
-          <a href="https://plants-path-collective.github.io/" class="btn-ghost" style="margin-top:24px;display:inline-block;" data-i18n="studio.cta">Studio Projects</a>
-        </div>
-
-        <!-- Timeline -->
-        <div class="studio-right">
-          <div class="about-card" style="height:100%;box-sizing:border-box;">
-            <div class="about-card-title" data-i18n="about.timeline">Timeline</div>
-            <div class="timeline">
-              <div class="tl-item">
-                <div class="tl-track"><div class="tl-dot c"></div><div class="tl-line"></div></div>
-                <div>
-                  <div class="tl-year">2026</div>
-                  <div class="tl-title">Hunters: Vega (WIP)</div>
-                  <div class="tl-sub">PPCo — Bachelor's Final Project — In development</div>
-                </div>
-              </div>
-              <div class="tl-item">
-                <div class="tl-track"><div class="tl-dot"></div><div class="tl-line"></div></div>
-                <div>
-                  <div class="tl-year c">2025</div>
-                  <div class="tl-title">Break the Bubble</div>
-                  <div class="tl-sub">PPCo - GGJ 2025 — Demo released on itch.io</div>
-                </div>
-              </div>
-              <div class="tl-item">
-                <div class="tl-track"><div class="tl-dot c"></div><div class="tl-line"></div></div>
-                <div>
-                  <div class="tl-year">2024</div>
-                  <div class="tl-title">Car-Loop</div>
-                  <div class="tl-sub">PPCo - Demo released on itch.io</div>
-                </div>
-              </div>
-              <div class="tl-item">
-                <div class="tl-track"><div class="tl-dot"></div><div class="tl-line"></div></div>
-                <div>
-                  <div class="tl-year c">2024</div>
-                  <div class="tl-title">Hunters: Awakening</div>
-                  <div class="tl-sub">PPCo - Demo released on itch.io</div>
-                </div>
-              </div>
-              <div class="tl-item">
-                <div class="tl-track"><div class="tl-dot c"></div></div>
-                <div>
-                  <div class="tl-year c">2024</div>
-                  <div class="tl-title">Plants Path Collective</div>
-                  <div class="tl-sub">Founded the studio</div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        
-      </div>
+  <section class="section" id="projects">
+    <div class="proj-inner glass-panel">
+      <h2>Proyectos</h2>
+      <div class="proj-row"><span class="p-name">Hunters: Vega</span><span class="p-meta">2026 — WIP</span></div>
+      <div class="proj-row"><span class="p-name">Break the Bubble</span><span class="p-meta">2025 — GGJ Demo</span></div>
+      <div class="proj-row"><span class="p-name">Car-Loop</span><span class="p-meta">2024 — Demo</span></div>
+      <div class="proj-row"><span class="p-name">Hunters: Awakening</span><span class="p-meta">2024 — Demo</span></div>
     </div>
   </section>
 
-  <!-- ═══════════════════ DEVLOG ═══════════════════ -->
-  <section id="devlog">
-    <div class="wrap">
-      <div class="sec-head fade-in">
-        <span class="sec-tag" data-i18n="devlog.tag">03 — Devlog</span>
-        <h2 class="sec-title">Dev<br>
-          <span class="sec-title-acc">Log</span></span></h2>
-        <div class="sec-rule"></div>
-      </div>
-
-      <div class="devlog-layout">
-        
-        <!-- Posts list -->
-        <div>
-          <div id="devlog-posts" class="dlog-list">
-            <!-- Populated by blogLoader.js → renderDevlogPreview() -->
-          </div>
-          <a href="blog.html" class="btn-dim" style="margin-top:20px;display:inline-block;" data-i18n="devlog.viewall">View All Posts →</a>
-        </div>
-
-        <!-- Sidebar -->
-        <div class="dlog-sidebar">
-          <div class="dlog-sidebar-panel">
-            <div class="sidebar-label" data-i18n="devlog.sidebar.tags">Tags</div>
-            <div class="tag-cloud" id="devlog-tag-cloud">
-              <!-- Populated by blogLoader.js -->
-            </div>
-          </div>
-          <div class="dlog-sidebar-panel">
-            <div class="sidebar-label" data-i18n="devlog.sidebar.projects">Projects</div>
-            <div class="tag-cloud" id="devlog-proj-filter">
-              <!-- Populated by blogLoader.js -->
-            </div>
-          </div>
-        </div>
-      </div>
+  <section class="section" id="contact">
+    <div class="contact-inner glass-panel">
+      <h2>Hablemos de tu próximo proyecto</h2>
+      <div class="contact-links"><a href="#">Email ↗</a><a href="#">GitHub ↗</a><a href="#">itch.io ↗</a><a href="#">LinkedIn ↗</a></div>
     </div>
   </section>
-
-  <!-- ═══════════════════ ABOUT ═══════════════════ -->
-  <section id="about">
-    <div class="wrap">
-      <div class="sec-head fade-in">
-        <span class="sec-tag" data-i18n="about.tag">04 — About</span>
-        <h2 class="sec-title" data-i18n="about.title">About<br></h2>
-        <span class="sec-title-acc" data-i18n="about.title.2">Me</span></h2>
-        <div class="sec-rule"></div>
-      </div>
-
-      <div class="about-layout">
-        <!-- Bio -->
-        <div class="about-bio fade-in">
-          <p class="about-p" data-i18n="about.p1" data-i18n-html="true">...</p>
-          <p class="about-p" data-i18n="about.p2" data-i18n-html="true">...</p>
-          <p class="about-p" data-i18n="about.p3" data-i18n-html="true">...</p>
-        </div>
-
-        <!-- Profile Pic -->
-        <div class="about-photo fade-in">
-          <div style="position:relative;border:1px solid var(--border-light);overflow:hidden;">
-            <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--green),transparent);z-index:2;"></div>
-            <div style="position:absolute;bottom:12px;right:12px;width:22px;height:22px;border-bottom:1px solid var(--pink);border-right:1px solid var(--pink);z-index:2;pointer-events:none;"></div>
-            <img src="assets/pfp.webp" alt="..." style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;filter:saturate(.85) brightness(.9);">
-          </div>
-          <div style="font-family:var(--mono);font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--text-secondary);margin-top:10px;display:flex;align-items:center;gap:8px;">
-            <span style="color:var(--green)">//</span>
-            <span>Marcelo Herrera Vásquez — Santiago, Chile</span>
-          </div>
-        </div>
-
-        <!-- Skills -->
-        <div class="skill-section fade-in">
-          <div class="skill-section-title" data-i18n="about.skills">Technical Skills</div>
-          <div class="skills-grid">
-            <!-- ── GAME ENGINES ── -->
-            <div class="skill-cat">
-              <p class="skill-cat-title" data-i18n="about.skills.gameengines">Game Engines</p>
-              <div class="skill-chips">
-
-                <!-- Unity — white/light gray -->
-                <div class="skill-chip" style="--chip-color: #e0e0e0;">
-                    <span class="chip-icon"
-                          style="-webkit-mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@13/icons/unity.svg');
-                                     mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@13/icons/unity.svg');">
-                    </span>
-                  <span class="chip-name">Unity</span>
-                </div>
-
-                <!-- Unreal Engine — UE blue -->
-                <div class="skill-chip" style="--chip-color: #1488cc;">
-                      <span class="chip-icon"
-                            style="-webkit-mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@13/icons/unrealengine.svg');
-                                       mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@13/icons/unrealengine.svg');">
-                      </span>
-                  <span class="chip-name">Unreal Engine</span>
-                </div>
-
-                <!-- Ren'Py — pink (VN engine brand color) -->
-                <div class="skill-chip" style="--chip-color: #FF7DBF;">
-                      <span class="chip-icon-svg">
-                        <!-- Heart icon — matches Ren'Py's VN identity -->
-                        <svg viewBox="0 0 24 24" width="15" height="15" fill="#FF7DBF" xmlns="http://www.w3.org/2000/svg">
-                          <path d="M12 21.593c-5.63-5.539-11-10.297-11-14.402 0-3.791 3.068-5.191 5.281-5.191 1.312 0 4.151.501 5.719 4.457 1.59-3.968 4.464-4.447 5.726-4.447 2.54 0 5.274 1.621 5.274 5.181 0 4.069-5.136 8.625-11 14.402z"/>
-                        </svg>
-                      </span>
-                  <span class="chip-name">Ren'Py</span>
-                </div>
-
-              </div>
-            </div>
-
-            <!-- ── PROGRAMMING LANGUAGES ── -->
-            <div class="skill-cat">
-              <p class="skill-cat-title" data-i18n="about.skills.programming">Programming</p>
-              <div class="skill-chips">
-                <!-- C# custom sharp symbol -->
-                <div class="skill-chip" style="--chip-color: #9B4F96;">
-                      <span class="chip-icon-svg">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
-                        </svg>
-                      </span>
-                  <span class="chip-name">C#</span>
-                </div>
-                <!-- Python — Python blue -->
-                <div class="skill-chip" style="--chip-color: #4B8BBE;">
-                      <span class="chip-icon"
-                            style="-webkit-mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@13/icons/python.svg');
-                                       mask-image: url('https://cdn.jsdelivr.net/npm/simple-icons@13/icons/python.svg');">
-                      </span>
-                  <span class="chip-name">Python</span>
-                </div>
-              </div>
-            </div>
-
-            <!-- ── DESIGN SKILLS ── -->
-            <div class="skill-cat">
-              <p class="skill-cat-title" data-i18n="about.skills.design">Design Skills</p>
-              <div class="skill-chips">
-                <!-- Game Design — orange -->
-                <div class="skill-chip">
-                      <span class="chip-icon-svg">
-                        <svg viewBox="0 0 24 24" width="15" height="15" fill="none"
-                             stroke="#FF8C42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                          <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
-                        </svg>
-                      </span>
-                  <span class="chip-name">Game Design</span>
-                </div>
-                <!-- Level Design — green -->
-                <div class="skill-chip">
-                    <span class="chip-icon-svg">
-                      <svg viewBox="0 0 24 24" width="15" height="15" fill="none"
-                           stroke="#4ADE80" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <rect x="3" y="3" width="7" height="7"/>
-                        <rect x="14" y="3" width="7" height="7"/>
-                        <rect x="14" y="14" width="7" height="7"/>
-                        <rect x="3" y="14" width="7" height="7"/>
-                      </svg>
-                    </span>
-                  <span class="chip-name">Level Design</span>
-                </div>
-                <!-- Procedural Generation — violet -->
-                <div class="skill-chip">
-                      <span class="chip-icon-svg">
-                        <svg viewBox="0 0 24 24" width="15" height="15" fill="none"
-                             stroke="#A78BFA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                          <circle cx="12" cy="12" r="3"/>
-                          <line x1="12" y1="2" x2="12" y2="6"/>
-                          <line x1="12" y1="18" x2="12" y2="22"/>
-                          <line x1="4.22" y1="4.22" x2="7.05" y2="7.05"/>
-                          <line x1="16.95" y1="16.95" x2="19.78" y2="19.78"/>
-                          <line x1="2" y1="12" x2="6" y2="12"/>
-                          <line x1="18" y1="12" x2="22" y2="12"/>
-                          <line x1="4.22" y1="19.78" x2="7.05" y2="16.95"/>
-                          <line x1="16.95" y1="7.05" x2="19.78" y2="4.22"/>
-                        </svg>
-                      </span>
-                  <span class="chip-name">Procedural Generation</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════ CONTACT ═══════════════════ -->
-  <section id="contact">
-    <div class="contact-glow"></div>
-    <div class="wrap">
-      <div class="sec-head fade-in">
-        <span class="sec-tag" data-i18n="contact.tag">05 — Contact</span>
-        <h2 class="sec-title" data-i18n="contact.title">Let's<br><span class="acc">Talk</span></h2>
-        <div class="sec-rule"></div>
-      </div>
-
-      <div class="contact-layout">
-        <!-- Left: Links -->
-        <div class="fade-in">
-          <div class="contact-big">
-            <span class="out">GET</span>
-            <span class="filled">IN TOUCH</span>
-          </div>
-          <p class="contact-tagline" data-i18n="contact.tagline">
-            Open to collaborations, contract work, and interesting game jams. Always happy to talk about game design or discuss code.
-          </p>
-          <div class="contact-links">
-            <!-- Email -->
-            <a href="mailto:m.herreravsquez@outlook.com" class="clink">
-              <span class="clink-icon"><i class="fas fa-envelope"></i></span>
-              <span>m.herreravsquez@outlook.com</span>
-              <span class="clink-arrow">↗</span>
-            </a>
-            <!-- Twitter/X -->
-            <a href="https://twitter.com/mherreravsquez" target="_blank" rel="noopener" class="clink">
-              <span class="clink-icon"><i class="fab fa-x-twitter"></i></span>
-              <span>@mherreravsquez</span>
-              <span class="clink-arrow">↗</span>
-            </a>
-            <!-- GitHub -->
-            <a href="https://github.com/mherreravsquez" target="_blank" rel="noopener" class="clink">
-              <span class="clink-icon"><i class="fab fa-github"></i></span>
-              <span>github.com/mherreravsquez</span>
-              <span class="clink-arrow">↗</span>
-            </a>
-            <!-- Itch.io -->
-            <a href="https://mherreravsquez.itch.io/" target="_blank" rel="noopener" class="clink">
-              <span class="clink-icon"><i class="fab fa-itch-io"></i></span>
-              <span>mherreravsquez.itch.io</span>
-              <span class="clink-arrow">↗</span>
-            </a>
-            <!-- LinkedIn (fixed URL + proper icon) -->
-            <a href="https://www.linkedin.com/in/mherreravsquez" target="_blank" rel="noopener" class="clink">
-              <span class="clink-icon"><i class="fab fa-linkedin-in"></i></span>
-              <span>LinkedIn</span>
-              <span class="clink-arrow">↗</span>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════ FOOTER ═══════════════════ -->
-  <footer>
-    <div class="footer-logo">MH<span>V</span> &mdash; MARCELO HERRERA VÁSQUEZ</div>
-    <div class="footer-copy">© 2026 Marcelo Herrera Vásquez · Plants Path Collective · Santiago, Chile</div>
-    <div class="footer-right">
-      <a href="https://github.com/mherreravsquez"              target="_blank" rel="noopener"   class="footer-social">GitHub</a>
-      <a href="https://plants-path-collective.github.io/"      target="_blank" rel="noopener"   class="footer-social">Plants Path Collective Website</a>
-    </div>
-  </footer>
-
 </div>
 
-<!-- Scripts -->
-<script src="js/i18n.js"></script>
+<div class="bottom-nav glass-panel" id="bottomNav">
+  <button data-target="home" class="active">Home</button>
+  <button data-target="about">About</button>
+  <button data-target="projects">Projects</button>
+  <button data-target="contact">Contact</button>
+</div>
+
 <script src="js/main.js"></script>
-<script src="js/blogLoader.js"></script>
-<script>
-  document.addEventListener('DOMContentLoaded', () => {
-    const devlogEl = document.getElementById('devlog-posts');
-    if (devlogEl) BlogLoader.renderDevlogPreview(devlogEl, 4);
-  });
-</script>
 </body>
 </html>
