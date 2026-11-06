@@ -201,6 +201,37 @@
       "videos": [],
       "links": [],
       "devlogs": []
+    },
+    {
+      "id": "tank-city",
+      "ratio": "16:9",
+      "status": "released",
+      "releaseDate": "2026-08-28",
+      "engine": "Unity 6",
+      "genre": "Twin Stick Shooter",
+      "studio": null,
+      "personal": null,
+      "tags": ["Web", "Twin Stick Shooter"],
+      "title": {
+        "en": "Tank City",
+        "es": "Tank City"
+      },
+      "shortDesc": {
+        "en": null,
+        "es": null
+      },
+      "fullDesc": {
+        "en": null,
+        "es": null
+      },
+      "thumbnail": "thumb.webp",
+      "thumbClass": null,
+      "screenshots": [],
+      "videos": [],
+      "links": [
+        { "label": "Play on web", "url": "https://www.ulpomedia.com/games/TankCity/index.html", "icon": "🎮" }
+      ],
+      "devlogs": []
     }
   ]
 }
